@@ -5,8 +5,10 @@
 
 [Guitar audio datasets](https://github.com/sbarry753/cse123/wiki/Guitar-audio-datasets)
 
-#### Assorted links
+#### Uncategorized
 - https://github.com/craffel/pretty-midi -- python midi manipulation
 - https://pypi.org/project/pyfluidsynth/ -- synthesize audio from midi
 - https://jam.live/downloads/ -- guitar -> midi program
 - https://www.boyss-sound-e-scapes.com/guitar-di.html -- di guitar virtual instrument for generating synthetic training data
+- https://github.com/dada-bots/dadaGP -- guitarpro tablature dataset
+- https://github.com/rageagainsthepc/GuitarPro-to-Midi -- convert guitarpro to midi
