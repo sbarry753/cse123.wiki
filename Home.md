@@ -1,2 +1,6 @@
 ## Pages
-[Audio and neural networks on embedded systems](/Audio-and-neural-networks-on-embedded-systems)
+[Audio and neural networks on embedded systems](https://github.com/sbarry753/cse123/wiki/Audio-and-neural-networks-on-embedded-systems)
+
+[Deep learning for guitar transcription](https://github.com/sbarry753/cse123/wiki/Deep-learning-for-guitar-transcription)
+
+[Guitar audio datasets](https://github.com/sbarry753/cse123/wiki/Guitar-audio-datasets)
