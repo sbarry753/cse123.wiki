@@ -8,3 +8,4 @@
 #### Assorted links
 - https://github.com/craffel/pretty-midi -- python midi manipulation
 - https://pypi.org/project/pyfluidsynth/ -- synthesize audio from midi
+- https://jam.live/downloads/ -- guitar -> midi program
