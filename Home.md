@@ -6,5 +6,5 @@
 [Guitar audio datasets](https://github.com/sbarry753/cse123/wiki/Guitar-audio-datasets)
 
 #### Assorted links
-https://github.com/craffel/pretty-midi
-https://pypi.org/project/pyfluidsynth/ 
+- https://github.com/craffel/pretty-midi -- python midi manipulation
+- https://pypi.org/project/pyfluidsynth/ -- synthesize audio from midi
