@@ -7,5 +7,8 @@ Electric guitar DI, and acoustic recordings. Four subsets: playing techniques, m
 #### EG-IPT (Electric Guitar Instrumental Playing Techniques) Dataset - [paper](https://nime.org/proceedings/2025/nime2025_14.pdf), [zenodo](https://zenodo.org/records/15205644)
 Electric guitar DI and amplifier -> mic recordings. Hammer on, pull off, slides, vibrato, bends, muted notes, etc.
 
+#### GuitarSet Dataset - [github](https://github.com/marl/GuitarSet), [zenodo](https://zenodo.org/records/3371780)
+Recorded on 'hexaphonic pickup' on acoustic guitar, audio/midi pairs. One midi stream per string, would need to be merged.
+
 #### GAPS (Guitar-Aligned Performance Scores) Dataset - [Zenodo](https://zenodo.org/records/13962272) 
 Classical guitar recorded with microphone, time-aligned audio/MIDI pairs, 14 hours
