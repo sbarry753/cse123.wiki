@@ -1,11 +1,15 @@
 GOAT Dataset - [github](https://github.com/JackJamesLoth/GOAT-Dataset), [zenodo](https://zenodo.org/records/15690894)
+
 Electric guitar DI Audio/MIDI pairs, 6 hours, Zion requested access permission on 04/06/2026
 
-IDMT-SMT-Guitar Dataset - [web](https://www.idmt.fraunhofer.de/en/publications/datasets/guitar.html), [zenodo](https://zenodo.org/records/7544110)
+IDMT-SMT-Guitar Dataset - [website](https://www.idmt.fraunhofer.de/en/publications/datasets/guitar.html), [zenodo](https://zenodo.org/records/7544110)
+
 Electric guitar DI, and acoustic recordings. Four subsets: playing techniques, monophonic/polyphonic note events, longer form monophonic/polyphonic recordings, short musical pieces.
 
 EG-IPT (Electric Guitar Instrumental Playing Techniques) Dataset - [paper](https://nime.org/proceedings/2025/nime2025_14.pdf), [zenodo](https://zenodo.org/records/15205644)
+
 Electric guitar DI and amplifier -> mic recordings. Hammer on, pull off, slides, vibrato, bends, muted notes, etc.
 
 GAPS (Guitar-Aligned Performance Scores) Dataset - [Zenodo](https://zenodo.org/records/13962272) 
+
 Classical guitar recorded with microphone, time-aligned audio/MIDI pairs, 14 hours
