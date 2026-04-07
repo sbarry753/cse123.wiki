@@ -7,3 +7,4 @@
 
 #### Assorted links
 https://github.com/craffel/pretty-midi
+https://pypi.org/project/pyfluidsynth/ 
