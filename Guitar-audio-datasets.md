@@ -7,6 +7,8 @@ Electric guitar DI, amplifier recordings, 'egocentric' recordings, per-string MI
 #### The François Leduc Dataset - [zenodo (restricted)](https://zenodo.org/records/10984521), [download](https://huggingface.co/datasets/xavriley/FrancoisLeducGuitarDataset)
 Audio/MIDI time-aligned pairs. Sounds like some acoustic recordings, some amplifier recordings
 
+#### EGDB Dataset - [website](https://ss12f32v.github.io/Guitar-Transcription/), [gdrive download](https://drive.google.com/drive/folders/1h9DrB4dk4QstgjNaHh7lL7IMeKdYw82_)
+Electric guitar DI and amplifier recordings. 
 
 #### IDMT-SMT-Guitar Dataset - [website](https://www.idmt.fraunhofer.de/en/publications/datasets/guitar.html), [zenodo](https://zenodo.org/records/7544110)
 Electric guitar DI, and acoustic recordings. Four subsets: playing techniques, monophonic/polyphonic note events, longer form monophonic/polyphonic recordings, short musical pieces.
