@@ -1,0 +1,2 @@
+## Research papers
+[Learn from Virtual Guitar: A Comparative Analysis of Automatic Guitar Transcription using Synthetic and Real Audio](https://doi.org/10.1109/WASPAA66052.2025.11230954) -- Can you use synthesized guitar audio to train a note detection model?
