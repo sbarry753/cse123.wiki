@@ -14,3 +14,4 @@
 - https://github.com/rageagainsthepc/GuitarPro-to-Midi -- convert guitarpro to midi
 - https://www.plogue.com/products/sforzando.html -- sfz virtual instrument sampler
 - https://www.ir.isas.jaxa.jp/~cyamauch/AccurateSalamander/ -- sfz virtual instrument piano
+- https://synthtab.dev/  -- di electric guitar synthetic dataset
