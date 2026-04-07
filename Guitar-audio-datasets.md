@@ -1,6 +1,9 @@
 #### GOAT (Guitar on Audio and Tablatures) Dataset - [github](https://github.com/JackJamesLoth/GOAT-Dataset), [zenodo](https://zenodo.org/records/15690894)
 Electric guitar DI Audio/MIDI pairs, 6 hours, Zion requested access permission on 04/06/2026
 
+#### Guitar-TECHS Dataset - [website](https://guitar-techs.github.io/), [zenodo](https://zenodo.org/records/14963133)
+Electric guitar DI, amplifier recordings, 'egocentric' recordings, per-string MIDI tracks
+
 #### IDMT-SMT-Guitar Dataset - [website](https://www.idmt.fraunhofer.de/en/publications/datasets/guitar.html), [zenodo](https://zenodo.org/records/7544110)
 Electric guitar DI, and acoustic recordings. Four subsets: playing techniques, monophonic/polyphonic note events, longer form monophonic/polyphonic recordings, short musical pieces.
 
