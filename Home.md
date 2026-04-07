@@ -4,3 +4,6 @@
 [Deep learning for guitar transcription](https://github.com/sbarry753/cse123/wiki/Deep-learning-for-guitar-transcription)
 
 [Guitar audio datasets](https://github.com/sbarry753/cse123/wiki/Guitar-audio-datasets)
+
+#### Assorted links
+https://github.com/craffel/pretty-midi
