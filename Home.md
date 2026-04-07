@@ -12,3 +12,4 @@
 - https://www.boyss-sound-e-scapes.com/guitar-di.html -- di guitar virtual instrument for generating synthetic training data
 - https://github.com/dada-bots/dadaGP -- guitarpro tablature dataset
 - https://github.com/rageagainsthepc/GuitarPro-to-Midi -- convert guitarpro to midi
+- https://www.plogue.com/products/sforzando.html -- sfz virtual instrument sampler
