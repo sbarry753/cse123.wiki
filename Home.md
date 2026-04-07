@@ -9,3 +9,4 @@
 - https://github.com/craffel/pretty-midi -- python midi manipulation
 - https://pypi.org/project/pyfluidsynth/ -- synthesize audio from midi
 - https://jam.live/downloads/ -- guitar -> midi program
+- https://www.boyss-sound-e-scapes.com/guitar-di.html -- di guitar virtual instrument for generating synthetic training data
