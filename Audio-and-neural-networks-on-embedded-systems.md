@@ -11,6 +11,8 @@
 - [product page](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/)
 
 ## Research papers
+[Real-Time Low Power Audio Distortion Circuit Modeling: a TinyML Deep Learning Approach](https://doi.org/10.1109/AICAS54282.2022.9870024): Guitar effect modeling on MAX78000; how to make up for loss in quality from model optimization
+
 [Compact Recurrent Neural Networks for Acoustic Event Detection on Low-Energy Low-Complexity Platforms, IEEE Journal of Selected Topics in Signal Processing](https://doi.org/10.1109/JSTSP.2020.2969775)
 
 [A Brief Review of Deep Neural Network Implementations for ARM Cortex-M Processor, Electronics, vol. 11](https://doi.org/10.3390/electronics11162545)
