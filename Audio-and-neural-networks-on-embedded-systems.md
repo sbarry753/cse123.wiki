@@ -2,6 +2,7 @@
 #### MAX78000FTHR Board
 - [product page](https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/max78000fthr.html)
 - [development resources](https://github.com/analogdevicesinc/MaximAI_Documentation/blob/main/MAX78000_Feather/README.md)
+- [Utilizing Multiple CNN Models in One Application Using MAX78000 and MAX78002](https://github.com/analogdevicesinc/MaximAI_Documentation/blob/main/MAX78002/Utilizing%20Multiple%20CNN%20Models.pdf)
 
 #### Daisy Seed
 - [product page](https://daisy.audio/)
